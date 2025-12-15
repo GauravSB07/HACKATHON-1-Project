@@ -26,4 +26,6 @@ Models (OpenRouter) : - mistralai/devstral-2512:free (Planner)
 
  Authors : Gaurav Ashish Niranjan Rishabh
 
+ --------------------------------------------------------------------------------
+
  December 2025 
