@@ -25,3 +25,5 @@ Models (OpenRouter) : - mistralai/devstral-2512:free (Planner)
                         tngtech/deepseek-r1t2-chimera:free (Referee)
 
  Authors : Gaurav Ashish Niranjan Rishabh
+
+ December 2025 
